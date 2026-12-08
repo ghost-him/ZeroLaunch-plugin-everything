@@ -917,6 +917,7 @@ impl Configurable for EverythingPlugin {
                     action: None,
                     detail_action: None,
                     drop: None,
+                    link: None,
                 },
             },
             SettingDefinition {
@@ -946,6 +947,7 @@ impl Configurable for EverythingPlugin {
                     action: None,
                     detail_action: None,
                     drop: None,
+                    link: None,
                 },
             },
             SettingDefinition {
@@ -973,6 +975,7 @@ impl Configurable for EverythingPlugin {
                     action: None,
                     detail_action: None,
                     drop: None,
+                    link: None,
                 },
             },
             SettingDefinition {
@@ -996,6 +999,7 @@ impl Configurable for EverythingPlugin {
                     action: None,
                     detail_action: None,
                     drop: None,
+                    link: None,
                 },
             },
             SettingDefinition {
@@ -1019,6 +1023,7 @@ impl Configurable for EverythingPlugin {
                     action: None,
                     detail_action: None,
                     drop: None,
+                    link: None,
                 },
             },
             SettingDefinition {
@@ -1051,6 +1056,7 @@ impl Configurable for EverythingPlugin {
                     action: None,
                     detail_action: None,
                     drop: None,
+                    link: None,
                 },
             },
         ]
